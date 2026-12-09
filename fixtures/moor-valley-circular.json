@@ -1,0 +1,48 @@
+{
+  "edition": "intake-one",
+  "source": "Moor valley office handover books C and D",
+  "entries": [
+    {
+      "id": "east-turn",
+      "revision": 1,
+      "scope": "moor-valley",
+      "office": "waybill-desk",
+      "code": "RV-7",
+      "station": "old-quarry",
+      "effective": "1921-01-01",
+      "expires": "1921-07-02",
+      "directions": [
+        "dispatch"
+      ],
+      "bulletin": "Waybill book C, page 14"
+    },
+    {
+      "id": "west-turn",
+      "revision": 1,
+      "scope": "moor-valley",
+      "office": "waybill-desk",
+      "code": "RV-7",
+      "station": "orchard-halt",
+      "effective": "1921-07-01",
+      "expires": "1922-01-01",
+      "directions": [
+        "dispatch"
+      ],
+      "bulletin": "Waybill book D, page 17"
+    },
+    {
+      "id": "bad-expiry",
+      "revision": 1,
+      "scope": "moor-valley",
+      "office": "waybill-desk",
+      "code": "RV-7",
+      "station": "old-quarry",
+      "effective": "1921-01-01",
+      "expires": "1920-01-01",
+      "directions": [
+        "dispatch"
+      ],
+      "bulletin": "Waybill book C, page 14"
+    }
+  ]
+}
