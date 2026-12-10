@@ -47,6 +47,7 @@ service/             业务服务包
     projection.py      Fold deliveries into versioned source indexes with per-entity revision fences.
     semantics.py       Decode telegram addresses across office transfers and codebook epochs.
     verify.py          Compute coverage checks from the durable read model and compare successive reports.
+    recheck.py         Recheck reroute batches, returning privacy-preserving count ranges per bureau and era.
     workflow.py        Expose publication, integrity checking, and contextual reading-room actions.
 tests/               领域规则、持久化、HTTP 与 CLI 的回归测试
 fixtures/            演示步骤及可复用业务示例输入
